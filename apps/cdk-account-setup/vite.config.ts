@@ -1,26 +1,27 @@
 import cdkToolbox from "@jaykingson/cdk-toolbox/vite-plus-base";
 import { defineApplicationConfig } from "@jaykingson/vite-plus-base";
 
-export default defineApplicationConfig({
+// A binding, so tsrs accepts Vite+ fields that PackageConfig does not list.
+const config = {
   bingo: {
     plugins: [cdkToolbox.preset()],
   },
   run: {
     tasks: {
       synth: {
-        command: "cdk synth",
+        command: "varlock run -- cdk synth",
         cache: false,
       },
       diff: {
-        command: "cdk diff",
+        command: "varlock run -- cdk diff",
         cache: false,
       },
       deploy: {
-        command: "cdk deploy --all",
+        command: "varlock run -- cdk deploy --all",
         cache: false,
       },
       "check-synth": {
-        command: "cdk synth",
+        command: "varlock run -- cdk synth",
         cache: false,
       },
       "check-all": {
@@ -35,4 +36,6 @@ export default defineApplicationConfig({
     exclude: ["**/node_modules/**", "**/.git/**", "cdk.out/**"],
     passWithNoTests: true,
   },
-});
+};
+
+export default defineApplicationConfig(config);

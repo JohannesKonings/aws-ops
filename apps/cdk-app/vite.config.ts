@@ -1,7 +1,8 @@
 import cdkToolbox from "@jaykingson/cdk-toolbox/vite-plus-base";
 import { defineApplicationConfig } from "@jaykingson/vite-plus-base";
 
-export default defineApplicationConfig({
+// A binding, so tsrs accepts Vite+ fields that PackageConfig does not list.
+const config = {
   bingo: {
     plugins: [cdkToolbox.preset()],
   },
@@ -35,4 +36,6 @@ export default defineApplicationConfig({
     exclude: ["**/node_modules/**", "**/.git/**", "cdk.out/**"],
     passWithNoTests: true,
   },
-});
+};
+
+export default defineApplicationConfig(config);

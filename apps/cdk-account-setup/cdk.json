@@ -3,6 +3,7 @@
   "requireApproval": "never",
   "versionReporting": false,
   "context": {
-    "@aws-cdk/core:target-partitions": ["aws", "aws-cn"]
+    "@aws-cdk/core:target-partitions": ["aws", "aws-cn"],
+    "@aws-cdk/core:enablePartitionLiterals": true
   }
 }

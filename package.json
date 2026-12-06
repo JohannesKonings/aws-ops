@@ -1,15 +1,17 @@
 {
   "name": "aws-ops",
+  "private": true,
+  "type": "module",
   "scripts": {
     "prepare": "vp config",
     "test": "vp test",
     "check-all": "vp check && vp test"
   },
   "devDependencies": {
-    "dependency-cruiser": "^18.5.0",
-    "@types/node": "^26.6.10",
     "@jaykingson/cdk-toolbox": "*",
     "@jaykingson/vite-plus-base": "0.0.20",
+    "@types/node": "^26.6.10",
+    "dependency-cruiser": "^18.5.0",
     "tsrs": "7.1.0-beta.tsrs2"
   },
   "devEngines": {
@@ -26,7 +28,5 @@
   },
   "engines": {
     "node": ">=26.13.1"
-  },
-  "private": true,
-  "type": "module"
+  }
 }

@@ -1,5 +1,3 @@
-
-
 ## Agent skills
 
 ### Issue tracker
@@ -25,4 +23,3 @@ Type-check with `vp check` (`tsrs`). `@jaykingson/vite-plus-base` owns the `tsrs
 ### GitHub Actions
 
 CI runner images and action versions are pinned by `@jaykingson/vite-plus-base`. Renovate does not bump them. See `docs/agents/github-actions.md`.
-
