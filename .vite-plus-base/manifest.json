@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "dependencies": [
+    {
+      "name": "@types/node",
+      "range": "^26.6.10",
+      "level": "workspace",
+      "package": ".",
+      "plugin": "@jaykingson/vite-plus-base",
+      "block": "typescript",
+      "status": "added"
+    },
+    {
+      "name": "dependency-cruiser",
+      "range": "^18.5.0",
+      "level": "workspace",
+      "package": ".",
+      "plugin": "@jaykingson/vite-plus-base",
+      "block": "agent-skills",
+      "status": "added"
+    },
+    {
+      "name": "tsrs",
+      "range": "7.1.0-beta.tsrs2",
+      "level": "workspace",
+      "package": ".",
+      "plugin": "@jaykingson/vite-plus-base",
+      "block": "typescript",
+      "status": "added"
+    },
+    {
+      "name": "aws-cdk",
+      "range": "2.1144.0",
+      "level": "package",
+      "package": "apps/cdk-account-setup",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    },
+    {
+      "name": "aws-cdk-lib",
+      "range": "2.272.0",
+      "level": "package",
+      "package": "apps/cdk-account-setup",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    },
+    {
+      "name": "cdk-preflight",
+      "range": "^1.20.19",
+      "level": "package",
+      "package": "apps/cdk-account-setup",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-preflight",
+      "status": "added"
+    },
+    {
+      "name": "constructs",
+      "range": "^10.8.1",
+      "level": "package",
+      "package": "apps/cdk-account-setup",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    },
+    {
+      "name": "aws-cdk",
+      "range": "2.1144.0",
+      "level": "package",
+      "package": "apps/cdk-app",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    },
+    {
+      "name": "aws-cdk-lib",
+      "range": "2.272.0",
+      "level": "package",
+      "package": "apps/cdk-app",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    },
+    {
+      "name": "cdk-preflight",
+      "range": "^1.20.19",
+      "level": "package",
+      "package": "apps/cdk-app",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-preflight",
+      "status": "added"
+    },
+    {
+      "name": "constructs",
+      "range": "^10.8.1",
+      "level": "package",
+      "package": "apps/cdk-app",
+      "plugin": "cdk-toolbox",
+      "block": "cdk-apps",
+      "status": "added"
+    }
+  ]
+}

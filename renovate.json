@@ -1,0 +1,40 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "group:vitePlus"
+  ],
+  "minimumReleaseAge": "2 days",
+  "packageRules": [
+    {
+      "description": "Allow immediate updates for @jaykingson/vite-plus-base, @jaykingson/cdk-toolbox",
+      "matchPackageNames": [
+        "@jaykingson/vite-plus-base",
+        "@jaykingson/cdk-toolbox"
+      ],
+      "minimumReleaseAge": null
+    },
+    {
+      // vite-plus-base pins GitHub Actions and runner images deliberately.
+      // Renovate does not bump the github-actions manager or runner images.
+      // The base maintainer upgrades them in a deliberate PR after a release is at least 2 days old.
+      "description": "vite-plus-base pins GitHub Actions and runner images deliberately. Renovate does not bump the github-actions manager or runner images. The base maintainer upgrades them in a deliberate PR after a release is at least 2 days old.",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "enabled": false
+    },
+    {
+      // Runner images (runs-on) are pinned by vite-plus-base to an explicit image.
+      // Renovate does not bump github-runners.
+      "description": "Runner images (runs-on) are pinned by vite-plus-base to an explicit image. Renovate does not bump github-runners.",
+      "matchDatasources": [
+        "github-runners"
+      ],
+      "enabled": false
+    }
+  ],
+  "vulnerabilityAlerts": {
+    "enabled": true
+  }
+}

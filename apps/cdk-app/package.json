@@ -1,0 +1,13 @@
+{
+  "name": "cdk-app",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@jaykingson/vite-plus-base": "0.0.20",
+    "@jaykingson/cdk-toolbox": "0.0.4",
+    "cdk-preflight": "^1.20.19",
+    "aws-cdk": "2.1144.0",
+    "aws-cdk-lib": "2.272.0",
+    "constructs": "^10.8.1"
+  }
+}

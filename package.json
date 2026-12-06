@@ -1,0 +1,32 @@
+{
+  "name": "aws-ops",
+  "scripts": {
+    "prepare": "vp config",
+    "test": "vp test",
+    "check-all": "vp check && vp test"
+  },
+  "devDependencies": {
+    "dependency-cruiser": "^18.5.0",
+    "@types/node": "^26.6.10",
+    "@jaykingson/cdk-toolbox": "*",
+    "@jaykingson/vite-plus-base": "0.0.20",
+    "tsrs": "7.1.0-beta.tsrs2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.23.0",
+      "onFail": "download"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^26.13.1",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=26.13.1"
+  },
+  "private": true,
+  "type": "module"
+}
